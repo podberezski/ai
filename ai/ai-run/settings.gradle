@@ -8,3 +8,6 @@
  */
 
 rootProject.name = 'openapi'
+rootProject.name = 'email-sender'
+
+// test
